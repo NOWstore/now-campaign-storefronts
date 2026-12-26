@@ -2,6 +2,10 @@
 
 All notable changes to NOW Campaign Storefronts for WooCommerce are documented here. Historical entries retain their release-time names.
 
+## 1.4.9 — 2026-12-26
+
+- Updated the campaign list and editor with NOW typography, colors and controls. Long campaign titles now fit on small screens.
+
 ## 1.4.8 — 2026-12-11
 
 ### Added
