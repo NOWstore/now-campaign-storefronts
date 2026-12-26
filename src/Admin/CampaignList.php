@@ -21,8 +21,18 @@ final class CampaignList {
 	) {}
 
 	public function register(): void {
+		add_action( 'admin_enqueue_scripts', [ $this, 'enqueue' ] );
 		add_filter( 'manage_' . PostType::TYPE . '_posts_columns', [ $this, 'columns' ] );
 		add_action( 'manage_' . PostType::TYPE . '_posts_custom_column', [ $this, 'renderColumn' ], 10, 2 );
+	}
+
+	public function enqueue( string $hook ): void {
+		$screen = get_current_screen();
+		if ( 'edit.php' !== $hook || ! $screen || PostType::TYPE !== $screen->post_type ) {
+			return;
+		}
+		Assets::enqueueBrand();
+		wp_enqueue_style( 'nowcastf-admin-list', NOWCASTF_URL . 'assets/css/admin-list.css', [ 'nowcastf-brand' ], NOWCASTF_VERSION );
 	}
 
 	public function columns( array $columns ): array {

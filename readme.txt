@@ -3,7 +3,7 @@ Contributors: bboyfan
 Tags: woocommerce, group buy, bulk discount, influencer, landing page
 Requires at least: 6.5
 Tested up to: 7.2
-Stable tag: 1.4.8
+Stable tag: 1.4.9
 Requires PHP: 8.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -165,6 +165,9 @@ No. External reports are designed around aggregate sales metrics and product per
 4. Password-protected live sales report for influencer collaboration — revenue, orders, refunds, and product breakdown.
 
 == Changelog ==
+
+= 1.4.9 =
+* Updated the campaign list and editor with NOW typography, colors and controls. Long campaign titles now fit on small screens.
 
 = 1.4.8 =
 * Added four MCP abilities for the official WordPress MCP Adapter default server: campaign listing, campaign detail, targeted campaign product updates, and targeted section patches.

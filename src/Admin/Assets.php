@@ -13,12 +13,22 @@ final class Assets {
 		add_action( 'admin_enqueue_scripts', [ $this, 'enqueue' ] );
 	}
 
+	public static function enqueueBrand(): void {
+		wp_enqueue_style( 'nowcastf-brand', NOWCASTF_URL . 'assets/now-admin/brand.css', [], NOWCASTF_VERSION );
+		add_action( 'all_admin_notices', [ self::class, 'renderBrand' ] );
+	}
+
+	public static function renderBrand(): void {
+		?>
+		<div class="now-admin-brand"><img width="60" height="25" src="<?php echo esc_url( NOWCASTF_URL . 'assets/now-admin/wordmark.svg' ); ?>" alt="NOW"> Campaign Storefronts</div>
+		<?php
+	}
+
 	public function enqueue( string $hook ): void {
 		$screen = get_current_screen();
 		if ( ! $screen || PostType::TYPE !== $screen->post_type ) {
 			return;
 		}
-		wp_enqueue_style( 'nowcastf-admin-list', NOWCASTF_URL . 'assets/css/admin-list.css', [], NOWCASTF_VERSION );
 		wp_enqueue_script( 'wc-enhanced-select' );
 		wp_enqueue_style( 'woocommerce_admin_styles' );
 		wp_enqueue_style( 'nowcastf-admin', NOWCASTF_URL . 'assets/css/admin.css', [], NOWCASTF_VERSION );
