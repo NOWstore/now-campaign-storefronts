@@ -2,7 +2,7 @@
 
 [English README](README.md) ·
 [WordPress.org](https://wordpress.org/plugins/now-campaign-storefronts/) ·
-[GitHub](https://github.com/bboyfan/now-campaign-storefronts)
+[GitHub](https://github.com/NOWstore/now-campaign-storefronts)
 
 > WooCommerce 團購外掛——幫你快速建立團購活動頁、設定開團專屬特惠價與混搭滿件折，並提供加密即時分潤報表給合作的 KOL 或團媽。不用複製商品、不用另建庫存，完全免費開源。
 
@@ -121,13 +121,15 @@ NOW Campaign Storefronts = 活動情境 + 活動價 + 訂單歸因 + 報表 + �
 ## 相關連結
 
 - **WordPress.org 官方外掛目錄**：[wordpress.org/plugins/now-campaign-storefronts](https://wordpress.org/plugins/now-campaign-storefronts/)
-- **GitHub 開源儲存庫**：[github.com/bboyfan/now-campaign-storefronts](https://github.com/bboyfan/now-campaign-storefronts)
+- **GitHub 開源儲存庫**：[github.com/NOWstore/now-campaign-storefronts](https://github.com/NOWstore/now-campaign-storefronts)
 
 台灣開發者維護的開源團購外掛。如果對你的開團業務有幫助，歡迎到 GitHub 給一顆 ⭐ 支持，也歡迎提 Issue 或 Pull Request！
 
 ## 開發
 
 此外掛使用 `Bboyfan\NowCampaignStorefronts\` PHP namespace，並保留 fallback autoloader。`composer.json` 會保留在公開 source 中，方便檢視與開發。
+
+從此 repo 開發與打包。[貢獻指南](CONTRIBUTING.md#build-an-installable-zip)有 ZIP 建置指令和測試方式。
 
 提交修改前應至少確認：
 
