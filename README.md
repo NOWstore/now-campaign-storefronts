@@ -2,7 +2,7 @@
 
 [繁體中文 README](README.zh-TW.md) ·
 [WordPress.org](https://wordpress.org/plugins/now-campaign-storefronts/) ·
-[GitHub](https://github.com/bboyfan/now-campaign-storefronts)
+[GitHub](https://github.com/NOWstore/now-campaign-storefronts)
 
 > Group buy pages, mix-and-match bulk discounts, and password-protected influencer sales reports for WooCommerce — without duplicating products or inventory.
 
@@ -101,7 +101,7 @@ The CSS distributed with the plugin is the project's source CSS; it is not gener
 
 ## WordPress.org release
 
-The source keeps its existing internal identifiers for backward compatibility. `scripts/build-wordpress-org.sh` creates the WordPress.org-ready package using the public identity `NOW Campaign Storefronts for WooCommerce`, slug `now-campaign-storefronts`, main file `now-campaign-storefronts.php`, and text domain `now-campaign-storefronts` without changing runtime class names, database identifiers, CSS classes, or option/meta prefixes.
+Develop and package from this repository. The source uses the `now-campaign-storefronts` text domain and retains the runtime identifiers used by existing sites. See [CONTRIBUTING.md](CONTRIBUTING.md#build-an-installable-zip) for the ZIP command.
 
 The WordPress.org package uses English canonical source strings. WordPress.org supplies translation language packs; no translation binaries are bundled in the ZIP.
 

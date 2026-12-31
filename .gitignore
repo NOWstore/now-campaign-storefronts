@@ -4,6 +4,13 @@ Thumbs.db
 .vscode/
 .env
 .env.*
+!.env.example
+/wp-tests-config.php
+*.sql
+*.sql.gz
+/AGENTS.md
+*.local.md
+/.dev/
 /vendor/
 /node_modules/
 /dist/
